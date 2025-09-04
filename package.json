@@ -1,0 +1,32 @@
+{
+  "name": "custom_elements_poc",
+  "version": "0.1.0",
+  "description": "Reactでカスタムエレメントを吐き出し、ページ上で各React製カスタムエレメントをマウントする",
+  "main": "index.js",
+  "scripts": {
+    "dev": "cross-env NODE_ENV=development webpack-dev-server --open --hot",
+    "build": "cross-env NODE_ENV=production webpack --progress --hide-modules",
+    "start": "node server.js",
+    "componentall": "npm-run-all component1 component2",
+    "component1": "cd my-component1 && cross-env NODE_ENV=production webpack",
+    "component2": "cd my-component2 && cross-env NODE_ENV=production webpack"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@babel/core": "^7.4.3",
+    "@babel/preset-env": "^7.4.3",
+    "@babel/preset-react": "^7.0.0",
+    "babel-loader": "^8.0.5",
+    "cross-env": "^5.2.0",
+    "express": "^4.16.4",
+    "webpack": "^4.29.6",
+    "webpack-dev-server": "^3.2.1"
+  },
+  "devDependencies": {
+    "html-webpack-plugin": "^3.2.0",
+    "npm-run-all": "^4.1.5",
+    "webpack-cli": "^3.3.0"
+  }
+}
